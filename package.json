@@ -1,0 +1,31 @@
+{
+  "name": "clientfirst",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev:server": "npm run dev -w server",
+    "dev:client": "npm run dev -w client",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "build": "npm run build --workspaces --if-present",
+    "start": "npm start -w server"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vikas123verma/clientfirst.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/vikas123verma/clientfirst/issues"
+  },
+  "homepage": "https://github.com/vikas123verma/clientfirst#readme",
+  "description": "",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
